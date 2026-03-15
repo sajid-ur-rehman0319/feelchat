@@ -1,0 +1,5 @@
+{
+  "name": "FeelChat",
+  "description": "A simple black and white chat application where users can login and sign up to chat.",
+  "requestFramePermissions": []
+}
